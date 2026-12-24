@@ -1,6 +1,6 @@
 cask "aim" do
-  version "0.1.0-canary.18"
-  sha256 "bce19f486a335ee971ec1416a53adb14196bf47e506abb599dfbcb96107891a0"
+  version "0.1.0-canary.19"
+  sha256 "b929f397ca4088964803c9ae7da6608cfd93f54a4d691d7b2e0a87f3146ad294"
 
   url "https://github.com/nd7-dev/aim/releases/download/v#{version}/Aim-#{version}-arm64.dmg"
   name "Aim"
